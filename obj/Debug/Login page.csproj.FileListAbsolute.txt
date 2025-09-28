@@ -1,0 +1,22 @@
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\bin\Debug\Login page.exe.config
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\bin\Debug\Login page.exe
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\bin\Debug\Login page.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login page.csproj.SuggestedBindingRedirects.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login_page.Form1.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login_page.Properties.Resources.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login page.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login page.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login page.exe
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login page.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2022\projects\Login page\obj\Debug\Login page.csproj.AssemblyReference.cache
+G:\Projects\Visual Studio projects\Login page\bin\Debug\Login page.exe.config
+G:\Projects\Visual Studio projects\Login page\bin\Debug\Login page.exe
+G:\Projects\Visual Studio projects\Login page\bin\Debug\Login page.pdb
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login page.csproj.AssemblyReference.cache
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login page.csproj.SuggestedBindingRedirects.cache
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login_page.Form1.resources
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login_page.Properties.Resources.resources
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login page.csproj.GenerateResource.cache
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login page.csproj.CoreCompileInputs.cache
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login page.exe
+G:\Projects\Visual Studio projects\Login page\obj\Debug\Login page.pdb

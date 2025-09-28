@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?>
+<Users>
+  <User>
+    <username>hesham12</username>
+    <birthdate>28/01/2003</birthdate>
+    <password>14010112</password>
+    <email>hesham@gmail.com</email>
+  </User>
+  <User>
+    <username>ahmed123</username>
+    <birthdate>7/15/2015</birthdate>
+    <password>12345678</password>
+    <email>ahmed@gmail.com</email>
+  </User>
+  <User>
+    <username>ahmed12345</username>
+    <birthdate>1/31/2000</birthdate>
+    <password>15677387</password>
+    <email>ahmed@gmail.com</email>
+  </User>
+  <User>
+    <username>12341</username>
+    <birthdate>12/8/2099</birthdate>
+    <password>12345671</password>
+    <email>a@gmail.com</email>
+  </User>
+  <User>
+    <username>hesham</username>
+    <birthdate>1/28/2003</birthdate>
+    <password>1209348756</password>
+    <email>hesham@gmail.com</email>
+  </User>
+  <User>
+    <username>12345</username>
+    <birthdate>7/24/2024</birthdate>
+    <password>12345678</password>
+    <email>1@gmail.com</email>
+  </User>
+  <User>
+    <username>09876</username>
+    <birthdate>7/24/2024</birthdate>
+    <password>09876543</password>
+    <email>s@gmail.com</email>
+  </User>
+</Users>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31919.166
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Login page", "Login page.csproj", "{FC4175A7-7E77-4281-B941-5CBF4D0AD04A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC4175A7-7E77-4281-B941-5CBF4D0AD04A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC4175A7-7E77-4281-B941-5CBF4D0AD04A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC4175A7-7E77-4281-B941-5CBF4D0AD04A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC4175A7-7E77-4281-B941-5CBF4D0AD04A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1E664D3-E3AB-49D0-9844-0AC138F92FFA}
+	EndGlobalSection
+EndGlobal
